@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { Header } from '../../components/Header';
 import { useSearchParams } from 'react-router';
 import { ProductsGrid } from './ProductsGrid';
+import BasketImage from '../../assets/icons/basket.png';
 import './HomePage.css';
 
 export function HomePage({ cart, loadCart }) {
@@ -27,7 +28,7 @@ export function HomePage({ cart, loadCart }) {
   return (
     <>
       <title>Ecommerce Project</title>
-      <link rel="icon" type="image/svg+xml" href="/home-favicon.png" />
+      <link rel="icon" type="image/png" href={BasketImage} />
 
       <Header cart={cart} />
 
